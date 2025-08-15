@@ -1,0 +1,19 @@
+{
+  "source_file": "data\\audio\\detailed\\sample_texts_0_uk.wav",
+  "results": [
+    {
+      "text": "Привіт, це демонстрація роботи української системи, син та зумовлення.",
+      "language": "uk",
+      "confidence": null,
+      "processing_time": 0.8868293762207031,
+      "model": "whisper"
+    },
+    {
+      "text": "Привіт, це демонстрація роботи української системи, син та зумовлення.",
+      "language": "auto-detected",
+      "confidence": null,
+      "processing_time": 2.4323339462280273,
+      "model": "transformers"
+    }
+  ]
+}

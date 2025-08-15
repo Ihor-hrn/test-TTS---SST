@@ -1,0 +1,30 @@
+# TTS Dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+TTS>=0.21.0
+coqui-tts>=0.21.0
+
+# Alternative TTS with Ukrainian support
+gtts>=2.5.0
+
+# STT Dependencies  
+openai-whisper>=20231117
+transformers>=4.30.0
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Audio processing
+pydub>=0.25.0
+
+# Evaluation
+jiwer>=3.0.0
+
+# Utilities
+tqdm>=4.65.0
+jupyter>=1.0.0
+ipython>=8.0.0
+requests>=2.31.0

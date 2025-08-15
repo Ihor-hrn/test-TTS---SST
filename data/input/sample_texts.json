@@ -1,0 +1,42 @@
+[
+  {
+    "text": "Привіт! Це демонстрація роботи української системи синтезу мовлення.",
+    "language": "ukrainian",
+    "category": "greeting"
+  },
+  {
+    "text": "Наша команда працює над створенням якісних AI-рішень.",
+    "language": "ukrainian",
+    "category": "description"
+  },
+  {
+    "text": "Технології машинного навчання відкривають нові можливості.",
+    "language": "ukrainian",
+    "category": "technology"
+  },
+  {
+    "text": "Hello! This is a demonstration of the English text-to-speech system.",
+    "language": "english",
+    "category": "greeting"
+  },
+  {
+    "text": "Our team is working on creating high-quality AI solutions.",
+    "language": "english",
+    "category": "description"
+  },
+  {
+    "text": "Machine learning technologies open up new possibilities.",
+    "language": "english",
+    "category": "technology"
+  },
+  {
+    "text": "Дослідження в галузі обробки природної мови активно розвиваються.",
+    "language": "ukrainian",
+    "category": "research"
+  },
+  {
+    "text": "Системи розпізнавання мовлення стають все більш точними.",
+    "language": "ukrainian",
+    "category": "technology"
+  }
+]

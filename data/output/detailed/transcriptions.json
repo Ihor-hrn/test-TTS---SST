@@ -1,0 +1,362 @@
+[
+  {
+    "file": "detailed\\sample_texts_0_uk.wav",
+    "size_mb": 0.5229301452636719,
+    "transcriptions": [
+      {
+        "text": "Привіт, це демонстрація роботи української системи, син та зумовлення.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.7698979377746582,
+        "model": "whisper"
+      },
+      {
+        "text": "Привіт, це демонстрація роботи української системи, син та зумовлення.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.5222325325012207,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_1_uk.wav",
+    "size_mb": 0.41391754150390625,
+    "transcriptions": [
+      {
+        "text": "наша команда працюет над створением якесных AI-решень.",
+        "language": "ru",
+        "confidence": null,
+        "processing_time": 0.7172150611877441,
+        "model": "whisper"
+      },
+      {
+        "text": "Наша команда працюет над створением якисных AI-решень.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.9196839332580566,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_2_uk.wav",
+    "size_mb": 0.42401123046875,
+    "transcriptions": [
+      {
+        "text": "Технології машинного навчання відкрывають нові можливості.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.7140450477600098,
+        "model": "whisper"
+      },
+      {
+        "text": "Технології машинного навчання відкривають нові можливості.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.9138085842132568,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_3_en.wav",
+    "size_mb": 0.4621124267578125,
+    "transcriptions": [
+      {
+        "text": "Hello, this is our demonstration of the English text to speech system.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.6387152671813965,
+        "model": "whisper"
+      },
+      {
+        "text": "Hello. This is our demonstration of the English text to speech system.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.5103368759155273,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_4_en.wav",
+    "size_mb": 0.4327545166015625,
+    "transcriptions": [
+      {
+        "text": "Our team is working on creating high quality A solutions.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.5634088516235352,
+        "model": "whisper"
+      },
+      {
+        "text": "Our team is working on creating high-quality A solutions.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.2666237354278564,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_5_en.wav",
+    "size_mb": 0.3448638916015625,
+    "transcriptions": [
+      {
+        "text": "Machine Learning Technologies open up new possibilities.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.5393538475036621,
+        "model": "whisper"
+      },
+      {
+        "text": "Machine learning technologies open up new possibilities.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.057145595550537,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_6_uk.wav",
+    "size_mb": 0.4563140869140625,
+    "transcriptions": [
+      {
+        "text": "дослідження в галузі обробки природної мови активно розвиваються.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.7876303195953369,
+        "model": "whisper"
+      },
+      {
+        "text": "дослідження в галузі обробки природної мови активно розвиваються.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.2822914123535156,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_7_uk.wav",
+    "size_mb": 0.40584564208984375,
+    "transcriptions": [
+      {
+        "text": "Системы распизнования мовления стоют в сэбельшточной мы.",
+        "language": "ru",
+        "confidence": null,
+        "processing_time": 0.6947276592254639,
+        "model": "whisper"
+      },
+      {
+        "text": "Системы распизнования мовлы не стоют в сэбильш точной мы.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.0530972480773926,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_8_en.wav",
+    "size_mb": 0.3624420166015625,
+    "transcriptions": [
+      {
+        "text": "Thank you for your attention to our Language Processing Project.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.5702164173126221,
+        "model": "whisper"
+      },
+      {
+        "text": "Thank you for your attention to our language processing project.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.2857143878936768,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "detailed\\sample_texts_9_en.wav",
+    "size_mb": 0.3458404541015625,
+    "transcriptions": [
+      {
+        "text": "this system can work with different languages and voices.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.5590503215789795,
+        "model": "whisper"
+      },
+      {
+        "text": "this system can work with different languages and voices.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.1963870525360107,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "multilingual\\english_ljspeech.wav",
+    "size_mb": 0.4249420166015625,
+    "transcriptions": [
+      {
+        "text": "This is a demonstration of different voices in text to speech synthesis.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.589569091796875,
+        "model": "whisper"
+      },
+      {
+        "text": "This is a demonstration of different voices in text to speech synthesis.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.2554314136505127,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "multilingual\\performance_test_0.wav",
+    "size_mb": 0.20598983764648438,
+    "transcriptions": [
+      {
+        "text": "короткий текст для теста",
+        "language": "ru",
+        "confidence": null,
+        "processing_time": 0.514765739440918,
+        "model": "whisper"
+      },
+      {
+        "text": "Короткий текст для теста.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.0933682918548584,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "multilingual\\performance_test_1.wav",
+    "size_mb": 0.4845733642578125,
+    "transcriptions": [
+      {
+        "text": "Це середній задовженою текст для перевірки швидкості, сим та зумовлення.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.7260677814483643,
+        "model": "whisper"
+      },
+      {
+        "text": "Це середній задовженою текст для перевірки швидкості, син та зумовлення.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.4959564208984375,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "multilingual\\performance_test_2.wav",
+    "size_mb": 1.1002883911132812,
+    "transcriptions": [
+      {
+        "text": "Це довгий текст для тестування продуктивності сестеми синти зумовлення. Він містить декілька речень і дозволяє оцінити швидкість обробки більших обсягів тексту.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 1.3200883865356445,
+        "model": "whisper"
+      },
+      {
+        "text": "Це довгий текст для тестування продуктивності сестеми синтезумовлення. Він містить декілька речень і дозволяє оцінити швидкість обробки більших обсягів тексту.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 4.612354278564453,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "multilingual\\ukrainian_normal.wav",
+    "size_mb": 0.4886131286621094,
+    "transcriptions": [
+      {
+        "text": "Це демонстрація різних голосів української системи СИН та Зумовлення.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.7503499984741211,
+        "model": "whisper"
+      },
+      {
+        "text": "Це демонстрація різних голосів української системи син та зумовлення.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.1688647270202637,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "multilingual\\ukrainian_slow.wav",
+    "size_mb": 0.5915679931640625,
+    "transcriptions": [
+      {
+        "text": "Це демонстрація різних голосів української системи СИНТЕЗУМОВЛЕНня.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.7917547225952148,
+        "model": "whisper"
+      },
+      {
+        "text": "Це демонстрація різних голосів української системи сентезумовлення.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.2114200592041016,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "simple\\simple_english.wav",
+    "size_mb": 0.3946685791015625,
+    "transcriptions": [
+      {
+        "text": "Hello, this is a test of the English text to speech system.",
+        "language": "en",
+        "confidence": null,
+        "processing_time": 0.5886838436126709,
+        "model": "whisper"
+      },
+      {
+        "text": "Hello, this is a test of the English text-to-speech system.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 1.669297456741333,
+        "model": "transformers"
+      }
+    ]
+  },
+  {
+    "file": "simple\\simple_ukrainian.wav",
+    "size_mb": 0.3977699279785156,
+    "transcriptions": [
+      {
+        "text": "Привіт, це тест української системи, симптозумовлення.",
+        "language": "uk",
+        "confidence": null,
+        "processing_time": 0.667710542678833,
+        "model": "whisper"
+      },
+      {
+        "text": "Привіт, це тест української сестеми Сим та Зумовлення.",
+        "language": "auto-detected",
+        "confidence": null,
+        "processing_time": 2.0283100605010986,
+        "model": "transformers"
+      }
+    ]
+  }
+]
